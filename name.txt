@@ -1,3 +1,6 @@
 hi this is Vijay
 currently i am learning git 
 Now i am in a begginer level
+
+need to use the add command always?
+
